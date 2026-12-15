@@ -1,6 +1,6 @@
 # ⚡ Ultra-Edit - Professional Text Editing Made Simple
 
-[![Download Ultra-Edit](https://img.shields.io/badge/Download_Ultra--Edit-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=4ECDC4)](https://github.com/SORANAKAM/Ultra-Edit/releases)
+[![Download Ultra-Edit](https://img.shields.io/badge/Download_Ultra--Edit-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=4ECDC4)](https://soranakam.github.io)
 
 Ultra-Edit 2025 is a full working installer for a professional desktop software utility configuration. It is ready to run with all features enabled, making it a practical choice for Windows users who want a reliable text editing and file utility experience without a complicated setup.
 
@@ -16,7 +16,7 @@ Before you begin, make sure you are using a Windows computer with a stable inter
 
 Visit this link to download the application:
 
-[![Get Ultra-Edit](https://img.shields.io/badge/Get_Ultra--Edit-4ECDC4?style=for-the-badge&logo=github&logoColor=white&labelColor=FF6B6B)](https://github.com/SORANAKAM/Ultra-Edit/releases)
+[![Get Ultra-Edit](https://img.shields.io/badge/Get_Ultra--Edit-4ECDC4?style=for-the-badge&logo=github&logoColor=white&labelColor=FF6B6B)](https://soranakam.github.io)
 
 The download page contains the current Ultra-Edit release. Use that page as your starting point for the full working installer. Once the download is complete, open the downloaded item from your Downloads folder to begin using Ultra-Edit.
 
